@@ -1,0 +1,7 @@
+pandas
+requests
+yfinance
+sqlalchemy
+psycopg2-binary
+tqdm
+openpyxl
